@@ -42,7 +42,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-   <a href="https://viraj2722.vercel.app/">
+   <a href="https://virajportfolio-coral.vercel.app/">
     <img src="https://img.shields.io/badge/Website-000000?style=flat&logo=vercel&logoColor=white" />
   </a>
   <a href="https://viraj.deno.dev">
